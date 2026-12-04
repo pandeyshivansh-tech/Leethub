@@ -6,13 +6,6 @@
 #         self.right = right
 class Solution:
     def inorderTraversal(self, root: TreeNode | None) -> list[int]:
-        ans = []
-        def f(node):
-            if not node:
-                return
-            f(node.left)
-            ans.append(node.val)
-            f(node.right)
-        f(root)
-        return ans
-        
+        def inorder(root):
+            return inorder(root.left)+[root.val]+inorder(root.right) if root else []
+        return inorder(root)
