@@ -73,6 +73,7 @@
 | [0162-find-peak-element](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0162-find-peak-element) |
 | [0704-binary-search](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0704-binary-search) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/pandeyshivansh-tech/Leethub/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Binary Search
 |  |
 | ------- |
@@ -93,6 +94,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0160-intersection-of-two-linked-lists) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/pandeyshivansh-tech/Leethub/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Hash Table
 |  |
 | ------- |
@@ -197,6 +199,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0067-add-binary) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/pandeyshivansh-tech/Leethub/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Dynamic Programming
 |  |
 | ------- |
