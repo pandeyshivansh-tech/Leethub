@@ -9,9 +9,9 @@ class Solution:
         def valid(root, left, right):
             if not root:
                 return True
-            if not (left<root.val<right):
+            if not left<root.val<right:
                 return False
-            left = valid(root.left, left, root.val) 
+            left = valid(root.left, left, root.val)
             right = valid(root.right, root.val, right)
             return left and right
         return valid(root, float("-inf"), float("inf"))
