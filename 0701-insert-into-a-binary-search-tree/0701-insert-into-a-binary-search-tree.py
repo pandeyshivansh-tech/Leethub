@@ -15,3 +15,6 @@ class Solution:
                 root.right = insert(root.right, val)
             return root
         return insert(root, val)
+
+
+    
