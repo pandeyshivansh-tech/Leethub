@@ -72,6 +72,7 @@
 | [0139-word-break](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0140-word-break-ii) |
 | [0162-find-peak-element](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0162-find-peak-element) |
+| [0198-house-robber](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0198-house-robber) |
 | [0704-binary-search](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0704-binary-search) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/pandeyshivansh-tech/Leethub/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -211,6 +212,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0139-word-break](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0140-word-break-ii) |
+| [0198-house-robber](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
