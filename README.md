@@ -137,6 +137,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0226-invert-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0938-range-sum-of-bst) |
@@ -152,6 +153,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0226-invert-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0547-number-of-provinces) |
 | [0938-range-sum-of-bst](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0938-range-sum-of-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
@@ -168,6 +170,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0226-invert-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0938-range-sum-of-bst) |
@@ -189,6 +192,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0938-range-sum-of-bst) |
@@ -279,4 +283,12 @@
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+## Binary Lifting
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
