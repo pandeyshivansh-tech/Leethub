@@ -52,6 +52,7 @@
 | [0069-sqrtx](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1137-n-th-tribonacci-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/pandeyshivansh-tech/Leethub/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Array
 |  |
@@ -211,6 +212,7 @@
 | [0139-word-break](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
@@ -218,6 +220,7 @@
 | [0139-word-break](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1137-n-th-tribonacci-number) |
 ## Enumeration
 |  |
 | ------- |
