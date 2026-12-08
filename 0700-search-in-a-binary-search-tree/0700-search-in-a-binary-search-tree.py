@@ -9,7 +9,7 @@ class Solution:
         def search(root, val):
             if not root or root.val==val:
                 return root
-            if root.val>val:
+            if val<root.val:
                 return search(root.left, val)
             return search(root.right, val)
         return search(root, val)
