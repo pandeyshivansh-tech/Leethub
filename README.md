@@ -75,6 +75,7 @@
 | [0162-find-peak-element](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0198-house-robber) |
 | [0704-binary-search](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0704-binary-search) |
+| [0994-rotting-oranges](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0994-rotting-oranges) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/pandeyshivansh-tech/Leethub/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Binary Search
@@ -184,6 +185,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0547-number-of-provinces) |
+| [0994-rotting-oranges](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/pandeyshivansh-tech/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
 ## Divide and Conquer
 |  |
@@ -293,4 +295,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/pandeyshivansh-tech/Leethub/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
